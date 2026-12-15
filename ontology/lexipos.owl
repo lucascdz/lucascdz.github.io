@@ -91,7 +91,7 @@
 <!-- domain:UsageExample -->
   <owl:DatatypeProperty rdf:about="https://lucascdz.github.io/ontology/lexipos#preExampleTextNote">
     <rdfs:label xml:lang="en">pre-example text note</rdfs:label>
-    <rdfs:comment xml:lang="en">A note attached to a usage example and printed before its text.</rdfs:comment>
+    <rdfs:comment xml:lang="en">A note attached to a usage example and printed before the example text.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://lucascdz.github.io/ontology/lexipos"/>
     <rdfs:domain rdf:resource="http://www.w3.org/ns/lemon/lexicog#UsageExample"/>
     <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
@@ -99,7 +99,7 @@
 
   <owl:DatatypeProperty rdf:about="https://lucascdz.github.io/ontology/lexipos#postExampleTextNote">
     <rdfs:label xml:lang="en">post-example text note</rdfs:label>
-    <rdfs:comment xml:lang="en">A note attached to a usage example and printed after its text.</rdfs:comment>
+    <rdfs:comment xml:lang="en">A note attached to a usage example and printed after the example text.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://lucascdz.github.io/ontology/lexipos"/>
     <rdfs:domain rdf:resource="http://www.w3.org/ns/lemon/lexicog#UsageExample"/>
     <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
@@ -107,7 +107,7 @@
 
   <owl:DatatypeProperty rdf:about="https://lucascdz.github.io/ontology/lexipos#preExampleTranslationNote">
     <rdfs:label xml:lang="en">pre-example translation note</rdfs:label>
-    <rdfs:comment xml:lang="en">A note attached to a usage example and printed before its translation.</rdfs:comment>
+    <rdfs:comment xml:lang="en">A note attached to a usage example and printed before the translation of the example.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://lucascdz.github.io/ontology/lexipos"/>
     <rdfs:domain rdf:resource="http://www.w3.org/ns/lemon/lexicog#UsageExample"/>
     <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
@@ -115,7 +115,7 @@
 
   <owl:DatatypeProperty rdf:about="https://lucascdz.github.io/ontology/lexipos#postExampleTranslationNote">
     <rdfs:label xml:lang="en">post-example translation note</rdfs:label>
-    <rdfs:comment xml:lang="en">A note attached to a usage example and printed after its translation.</rdfs:comment>
+    <rdfs:comment xml:lang="en">A note attached to a usage example and printed after the translation of the example.</rdfs:comment>
     <rdfs:isDefinedBy rdf:resource="https://lucascdz.github.io/ontology/lexipos"/>
     <rdfs:domain rdf:resource="http://www.w3.org/ns/lemon/lexicog#UsageExample"/>
     <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
